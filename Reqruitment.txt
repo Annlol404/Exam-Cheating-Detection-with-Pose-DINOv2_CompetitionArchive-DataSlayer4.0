@@ -1,1 +1,12 @@
-
+torch
+transformers
+ultralytics
+opencv-python
+lightgbm
+scikit-learn
+pandas
+numpy
+joblib
+matplotlib
+tqdm
+nbformat
